@@ -206,6 +206,9 @@ nav a[aria-current]{color:var(--ink);box-shadow:none;background:color-mix(in srg
 /* readable text on colored cards in dark mode, and tab names that fit the smallest phones */
 .farm.on,.rec,.tcard,.addbar{color:var(--ld46);--ink:var(--ld46);--mute:var(--ld47);--go:var(--ld46);--goink:var(--ld0)}
 @media(max-width:350px){nav div{padding:6px 2px;gap:2px}nav a{font-size:12px;padding-inline:0}}
+/* photo places in Diagnose */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pslots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:14px}.pslots figure{margin:0;padding:14px;border-radius:20px;background:var(--soft);display:grid;gap:10px;align-content:start;justify-items:start;position:relative}.pslots img{width:100%;height:150px;object-fit:cover;border-radius:12px}.pslots figcaption b,.pslots figcaption span{display:block}.pslots figcaption span{font-size:15px;color:var(--mute)}.pbt{display:flex;flex-wrap:wrap;gap:8px;width:100%}.pbt .btn{flex:1 1 90px;min-height:50px;padding:8px 10px;font-size:16px;position:relative}.pbt input{position:absolute}
 textarea{font-size:16px}@media(max-width:899px){body{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}.toast{margin-bottom:env(safe-area-inset-bottom,0px)}}
 body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 #net{background:var(--soft);border-bottom:1px solid var(--line)}#net .in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-block:10px}#net p{flex:1 1 220px;font-size:15px}#net button{min-height:44px;padding:6px 16px;border:0;border-radius:10px;background:var(--go);color:var(--goink);font-weight:600;cursor:pointer}
@@ -228,6 +231,7 @@ body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inse
 <script src="ph/alerts.js"></script>
 <script src="hometests.js"></script>
 <script src="drawings.js"></script>
+<script src="leafscan.js"></script>
 <script src="costing.js"></script>
 <script src="prices.js"></script>
 <script src="phone/phone.js"></script>

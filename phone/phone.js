@@ -4,7 +4,7 @@
   const own = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
   const get = k => { try { return localStorage.getItem('gh-' + k) } catch { return null } }, put = k => { try { localStorage.setItem('gh-' + k, '1') } catch {} };
   const fail = code => Object.assign(new Error(code), {code});
-  window.PHONE = {own, files: {async save({filename, data}) {
+  window.PHONE = {own, full: 'https://claude.ai/artifact/4ZTNZKoMMM5EQTPRDLR8Nm#diagnose', files: {async save({filename, data}) {
     const f = new File([data], filename, {type: 'text/calendar'});
     if (ios && navigator.canShare?.({files: [f]})) return navigator.share({files: [f]}).catch(e => { throw fail(e.name === 'AbortError' ? 'declined' : 'failed') });
     const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);

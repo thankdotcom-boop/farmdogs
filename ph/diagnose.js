@@ -24,6 +24,20 @@ const SEE = {
   eggs: ['Eggs and young', 'Egg count drops suddenly'], abort: ['Eggs and young', 'Loses the pregnancy'], youngsick: ['Eggs and young', 'Mostly young animals are sick'], urine: ['Eggs and young', 'Red or dark urine'],
   fever: ['test', 'Does it have a fever?', 'Use an animal thermometer in the rectum, or ask a technician to do it. Fever is above 40 °C in pigs, goats and sheep, and above 39.5 °C in cattle and carabaos.'], eyelid: ['test', 'Are the inner eyelids pale or white?', 'Pull down the lower eyelid in daylight. Healthy is pink or red.'], novax: ['test', 'Were they never vaccinated, or is a booster late?', 'Check your record book or the Alerts tab.'], newcomer: ['test', 'Did new animals, visitors or meat scraps come in lately?', 'Think of the last 3 weeks.'], manysick: ['test', 'Are many animals sick at the same time?', 'Count the sick ones and write the number down.'], hotday: ['test', 'Did it start in the hot hours of the day?', 'See if they get better after shade and cool water.'], wetgrass: ['test', 'Did they eat wet young grass, legumes or much grain?', 'Think of the last 24 hours.'], wethouse: ['test', 'Is the bedding wet, or does the house smell strong?', 'Kneel at animal height. If your eyes sting, the air is bad.'], rainy: ['test', 'Did it start after heavy rain or sudden cold?', 'Think of the last week.'], skinlook: ['test', 'Are there tiny lice, mites or burrows on the skin?', 'Part the hair or feathers in bright light and look closely.'], tapbelly: ['test', 'Does the left belly sound like a drum?', 'Tap behind the last rib on the left side.'], milktest: ['test', 'Are there lumps in the first squirts of milk?', 'Squirt a little milk from each teat onto a dark cloth or cup.'],
 };
+// Colors the photo check can measure: [what it found, signs that can look like this]. The farmer confirms which sign it is.
+const LOOK = {
+  yellow: ['yellow color on the leaves', ['yellowOld', 'yellowNew', 'mottled', 'veins', 'edge', 'orange']],
+  spots: ['brown or dark spots, or holes', ['dots', 'rings', 'diamond', 'holes', 'purple', 'fspot']],
+  patch: ['a large brown or dark patch', ['wetpatch', 'rings', 'diamond', 'tips', 'edge', 'fspot', 'bottom']],
+  white: ['white or pale marks', ['powder', 'cotton', 'scale', 'trails', 'windows', 'webs']],
+  orange: ['orange marks', ['rust', 'orange', 'redtips']],
+  purple: ['purple marks', ['purple', 'redtips']],
+};
+// Photos to take: [key, name, tip].
+const SHOTS = {
+  plant: [['whole', 'Whole plant', 'Stand back 1 to 2 meters'], ['close', 'Sick leaf up close', 'Fill the photo with the leaf'], ['under', 'Under a leaf', 'Turn the leaf over'], ['part', 'Stem, roots or fruit', 'Any part that looks bad']],
+  animal: [['whole', 'Whole animal', 'From the side, at a safe distance'], ['close', 'Sick part up close', 'Skin, foot, eye or mouth'], ['drop', 'Droppings', 'If they look different'], ['house', 'Housing and bedding', 'Where it sleeps and eats']],
+};
 // Problem: [name, how common 1-3, signs {3 main, 2 common, 1 sometimes}, weather it likes, what to do now, how to be sure, level, source].
 // level: 0 usually safe to handle yourself, 1 ask a technician, 2 may spread fast or must be reported, call today.
 const PLANTALL = [
